@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ksaworks/goldcoach",
+  "title": "GoldCoach",
+  "description": "A coach that opens beside your AI and speaks with you, with the Selfie, GoldCheck and GoldSeam.",
+  "version": "0.1.0",
+  "websiteUrl": "https://ksaworks.com/goldseam-resources.html",
+  "repository": {
+    "url": "https://github.com/AcademyOne-Inc/GoldSeam",
+    "source": "github",
+    "subfolder": "goldcoach"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://goldcoach.ksaworks.com/mcp"
+    }
+  ]
+}
