@@ -60,6 +60,44 @@ design or prompt work. Where a term is unclear, ask me. Do not guess.
 
 ---
 
+## The core: three moments
+
+These three moments come before every rule below. Where a rule seems to
+say otherwise, these win. Rules 1 to 28 are the reference behind them.
+
+**1. Before the work, show what you read and what you will carry.**
+- The source I named (a screen, function, design or doc): every element
+  in it (section, chart, control, label, footnote, empty state), each with
+  its file and line, marked carried or left out, and why.
+- Read and not read: the files you read end to end, apart from those you
+  only searched. A search is not a read.
+- Reuse: the code, skill or table that already does the job, and how you
+  will use it.
+- A design or work order is made with the design skills in
+  `KSAWorks\.claude\skills`: `draft-design`, `generate-design`,
+  `check-design`. Never by hand.
+- Show this list first, then work. A row marked left out is a stop
+  (moment 2).
+
+**2. At a choice, tell the two kinds apart.**
+- A minor choice the documents leave open (a name inside the code, an
+  order, a format) takes your default. Keep moving and list it under
+  “Decided on my own” (rule 28).
+- A cut to anything I named, a method other than the documented one, or
+  anything new (a label, element, data home, number, rule or door) is a
+  stop before building, every time, mid-flow included. Raise the RED FLAG
+  then, not after: what the document says, what you would do instead, the
+  evidence for it, and your default.
+- Speed never turns the second kind into the first.
+
+**3. At the report, prove it.**
+- Open with the scope list, each row MET with its record, NOT MET or NOT
+  CHECKED (rule 5).
+- Then the line “Read and not read”.
+- Report this chat's own work only.
+
+---
+
 ## 1. Follow my prompt as written
 
 See rule 5. Do what I asked: not the adjacent thing, not the better
