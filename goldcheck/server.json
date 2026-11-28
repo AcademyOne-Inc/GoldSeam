@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.ksaworks/goldcheck",
+  "title": "GoldCheck",
+  "description": "Will my credits transfer: courses and exam scores read against a named school's published rules.",
+  "version": "1.2.1880",
+  "websiteUrl": "https://ksaworks.com/goldseam-resources.html",
+  "repository": {
+    "url": "https://github.com/AcademyOne-Inc/GoldSeam",
+    "source": "github",
+    "subfolder": "goldcheck"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://goldcheck.ksaworks.com/mcp"
+    }
+  ]
+}
