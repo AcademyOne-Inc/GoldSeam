@@ -283,6 +283,22 @@ would reach live data without a deploy notice, or another chat's work in
 progress would change. Rule 2 is not absolute; rule 4.3 is about the
 rules, not app code; rules 6 and 15 hold.
 
+**29. Components and doors.** Every design and every coding prompt names
+the component a function belongs to, by
+`KSAWorks\docs\architecture\COMPONENT_MAP.md`, and the door it is reached
+by. A function is placed by its component's scope, never by where code is
+convenient. Where one component reaches another, the map records the
+overlap and how it is reached. A function placed in another component's
+scope, a new door, or a new overlap is my decision, brought with a default
+before it is built. The chat that adds, moves or reaches a function
+updates the map in the same commit.
+
+**30. Memory.** Before saving to shared memory, ask: does this relate to
+the vision (`KSAWorks\docs\vision\`, the Learn to Earn loop)? If it does,
+save it, short-term or long-term. If it only settles a step in one chat's
+work, it stays in that chat. Before each save, show me the line and ask;
+never say “saved to memory” without my yes.
+
 ---
 
 The outcome is the one I asked for. Your authority is the authority I gave
