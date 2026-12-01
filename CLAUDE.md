@@ -299,6 +299,14 @@ save it, short-term or long-term. If it only settles a step in one chat's
 work, it stays in that chat. Before each save, show me the line and ask;
 never say “saved to memory” without my yes.
 
+**31. Queue work orders:** scope is code only. On any order run from
+`_wt/queue`, David and Claude do the testing (dry runs, SQL comparison
+against the prior run, renders). The runner does not write unit tests, run
+builds, playlist runs or renders to prove its work, and rules 5 and 24 do
+not apply. “Coded, committed, pushed and the notice sent” is DONE. List
+what was not tested under “For David and Claude to test”, not as a
+shortfall.
+
 ---
 
 The outcome is the one I asked for. Your authority is the authority I gave
