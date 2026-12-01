@@ -302,10 +302,12 @@ never say “saved to memory” without my yes.
 **31. Queue work orders:** scope is code only. On any order run from
 `_wt/queue`, David and Claude do the testing (dry runs, SQL comparison
 against the prior run, renders). The runner does not write unit tests, run
-builds, playlist runs or renders to prove its work, and rules 5 and 24 do
-not apply. “Coded, committed, pushed and the notice sent” is DONE. List
-what was not tested under “For David and Claude to test”, not as a
-shortfall.
+builds, playlist runs or renders to prove its work; rule 5's
+protected-outcomes check and rule 24's render check do not apply, and the
+rest of rule 5 holds. “Coded, committed, pushed and the notice sent” is
+DONE. List what was not tested under “For David and Claude to test”, not
+as a shortfall. This overrides rules 15 and 21 and moment 3 for queue
+orders only.
 
 ---
 
