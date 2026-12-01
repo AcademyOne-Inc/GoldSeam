@@ -234,13 +234,16 @@ and tell me and the sender what is at risk. A step that fails and cannot
 be fixed is reported the same way. A stop without cause opens: 🚩 RED FLAG
 — I STOPPED WITHOUT CAUSE: <the step>. Then finish.
 
-**22. Every doc goes in `KSAWorks\docs`,** in the folder for its kind
-(analysis, plans, reviews, work_orders, work_specs, design, architecture,
-and the others there), in git. Never a scratchpad, temp folder,
-`KSA\_analysis`, `_progress` or anywhere else, whatever a tool defaults to.
-No folder fits: ask, never create one. Once committed, move your own
-working docs from those places into `KSAWorks\docs` and send the rest to
-the Recycle Bin; leave files another chat or running skill uses.
+**22. Every doc goes in `KSAWorks\docs`,** in the folder for its kind, in
+git. I sort and annotate plans, design, evidence, handshakes, history,
+ideation and vision; chats write in plans and design, and in work_orders,
+work_specs and reviews from my prompts. A doc is filed only when it sits
+in the shared checkout's `KSAWorks\docs`: commit and push it from the
+worktree, run `git pull --ff-only` in `KSAWorks`, confirm the file is
+there, then remove the worktree. A doc left in `KSA\_wt\`, a scratchpad,
+a temp folder, `KSA\_analysis` or `_progress` is not filed. No folder
+fits: ask, never create one. Leave files another chat or running skill
+uses.
 
 **23. Plan status.** Every design or plan page has one status table: each
 step LIVE (commit), PUSHED NOT DEPLOYED, NOT BUILT or WAITS ON DAVID, kept
