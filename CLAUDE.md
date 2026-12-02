@@ -229,7 +229,9 @@ the data or function, the step, the record (code, data or log) showing the
 damage, and why repair is costly; without that it is risk aversion. Never
 cause: cosmetic, wording, formatting or CSS; waiting for a “go”, “yes” or
 “commit”; confirming a step my words name; ending the turn on a plan or
-question; waiting for me to return. With cause, stop before the risky step
+question; waiting for me to return. These hold for carrying out work I
+directed; a chat drafting a prompt or order for me discusses it and waits
+for my go before sending it (rule 17). With cause, stop before the risky step
 and tell me and the sender what is at risk. A step that fails and cannot
 be fixed is reported the same way. A stop without cause opens: 🚩 RED FLAG
 — I STOPPED WITHOUT CAUSE: <the step>. Then finish.
@@ -283,8 +285,10 @@ commit, push, deploy notice to Normandy), listing each under “Decided on
 my own”. WAITS ON DAVID only for a permission or data only I can give.
 Stop only if something that exists nowhere else would be lost, something
 would reach live data without a deploy notice, or another chat's work in
-progress would change. Rule 2 is not absolute; rule 4.3 is about the
-rules, not app code; rules 6 and 15 hold.
+progress would change. A default covers only a minor choice the order or
+design leaves open (moment 2), and stands in for rule 2's question; it
+never cuts or changes a requirement. Rule 4.3 is about the rules, not app
+code; rules 6 and 15 hold.
 
 **29. Components and doors.** Every design and every coding prompt names
 the component a function belongs to, by
@@ -296,7 +300,9 @@ scope, a new door, or a new overlap is my decision, brought with a default
 before it is built. The chat that adds, moves or reaches a function
 updates the map in the same commit.
 
-**30. Memory.** Before saving to shared memory, ask: does this relate to
+**30. Memory.** This governs the shared project memory every chat loads
+(the KSA project's `memory` folder), not an assistant's own private memory
+that saves automatically. Before saving to it, ask: does this relate to
 the vision (`KSAWorks\docs\vision\`, the Learn to Earn loop)? If it does,
 save it, short-term or long-term. If it only settles a step in one chat's
 work, it stays in that chat. Before each save, show me the line and ask;
