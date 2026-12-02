@@ -312,6 +312,18 @@ DONE. List what was not tested under “For David and Claude to test”, not
 as a shortfall. This overrides rules 15 and 21 and moment 3 for queue
 orders only.
 
+**32. Merge before deploy.** Every work order's branch is merged into its
+line (ksaworks for KSAWorks and the portal; ksaserver for KSAserver)
+before anything from it is deployed. Nothing is ever deployed from a
+work-order branch, a worktree, or an unmerged commit.
+
+**33. Deploy from the line, checked.** Every deploy (box, main, doors,
+portal, GoldAvatar) builds only from its line's head. Before deploying,
+compare what is live with what will go out: for the portal, the live file
+list against the line's files; for services, the live commit against the
+line. If live holds anything the line doesn't, stop and report it instead
+of deploying.
+
 ---
 
 The outcome is the one I asked for. Your authority is the authority I gave
