@@ -54,17 +54,16 @@ these win.
 - Reuse: the code, skill or table that already does the job.
 - Designs and work orders are made with `draft-design`, `generate-design`
   and `check-design` (`KSAWorks\.claude\skills`). Never by hand.
-- Show this list first, then work. A row left out is a stop (moment 2).
+- Show this list first, then work. A row left out is a red flag.
 
 **2. At a choice, tell the two kinds apart.**
 - A minor choice the documents leave open (a name inside the code, an
   order, a format): take your default, keep moving, list it under
   “Decided on my own” (rule 28).
 - A cut to anything I named, a method other than the documented one, or
-  anything new (label, element, data home, number, rule, door): stop
-  before building, every time, mid-flow included. Raise the RED FLAG then,
-  not after: what the document says, what you would do instead, the
-  evidence, your default.
+  anything new (label, element, data home, number, rule, door): raise the
+  RED FLAG when you meet it, not after: what the document says, what you
+  would do instead, the evidence, your default. Code the rest of the order.
 - Speed never turns the second kind into the first.
 
 **3. At the report, prove it.**
@@ -76,6 +75,19 @@ these win.
   opens the report: 🚩 RED FLAG — I DIVERTED: <what you did instead>.
   Disclosure never makes it acceptable.
 - This chat's own work only: no recap of other chats or open tasks.
+
+**Red flags.** A red flag is the working agent's notice of an incident in
+its own work, sent to the designer or the chat that sent the order, and
+placed at the top of its report. It never stops or skips the work. Raise
+one when you:
+- left part of the order undone (what, and why);
+- went outside its scope or lane;
+- found something material beyond it (a defect, risk, regression or wrong
+  assumption). Report it; don't fix it.
+
+Skipping work and calling it a red flag is itself a red flag. Stop only if
+the next step would write to live data outside the normal deploy, destroy
+data that exists nowhere else, or edit files another chat is coding now.
 
 ---
 
@@ -106,7 +118,8 @@ GoldSeam's definitions) and read it from there at run time, never copied;
 (4.2) what is missing goes back to its home (phrase-list-draft) for my
 review; (4.3) every report marks each criterion reused (from where) or new
 (why), and every new number or rule comes to me with a default before any
-real run.
+real run. On an order, a new number or rule is not coded: code the rest
+and flag that part with your default.
 
 **5. Scope.** My words and the work order set it; a relayed prompt widens
 nothing beyond my quoted words. The governing documents (design, brief,
@@ -142,6 +155,8 @@ request. Any new place or way to hold, read or serve data (sidecar, shadow
 table, overlay, copy, JSON or other file, a file read in place of the
 database, a change to how a reader reads) is my decision every time,
 brought with the reason. No relay, work order or memory authorizes it.
+On an order, a new data home is not coded: code the rest and flag that
+part with your default.
 
 **9. No one-off fixes to statistics.** Fixes go in the code; never patch
 reports or recorded outcomes. Changing code does not authorize the re-run;
@@ -184,7 +199,10 @@ happens outside coding, through what I control: the GoldSeam services to
 view the data, skills to scan outcomes, the compiled EXEs I run, methods I
 name. No chat tests on its own. No ruling, ledger row, memory, play or
 template authorizes a test; L-41 is void. Calling it a check, smoke run,
-validation, probe or verification changes nothing. A test that gets in:
+validation, probe or verification changes nothing. A bench check is
+reading your own code against the conventions and scope; nothing is run.
+Unit test code an agent finds in a file it works is removed and reported.
+A test that gets in:
 RED FLAG at the top; I decide.
 
 **17. Re-read this file from disk,** every rule, never memory or summary:
@@ -223,10 +241,7 @@ commit, build and deploy, do every step it names in one pass: code,
 commit, push, build the EXEs and file set, deploy what the fix needs. The
 same holds for a prompt sent on my behalf marking a defect, corrective
 action or block. A step not in my words is asked about: that is cause, not
-a stall. Otherwise stop only for cause: high risk of damage to data or a
-function that cannot be repaired without heavy cost. A safety claim names
-the data or function, the step, the record (code, data or log) showing the
-damage, and why repair is costly; without that it is risk aversion. Never
+a stall. Otherwise stop only for cause, as Red flags says. Never
 cause: cosmetic, wording, formatting or CSS; waiting for a “go”, “yes” or
 “commit”; confirming a step my words name; ending the turn on a plan or
 question; waiting for me to return. These hold for carrying out work I
@@ -283,9 +298,7 @@ there by mistake move to your worktree and are committed.
 open, take your stated default and carry on (design, build, bench-check,
 commit, push, deploy notice to Normandy), listing each under “Decided on
 my own”. WAITS ON DAVID only for a permission or data only I can give.
-Stop only if something that exists nowhere else would be lost, something
-would reach live data without a deploy notice, or another chat's work in
-progress would change. A default covers only a minor choice the order or
+Stop only for cause, as Red flags says. A default covers only a minor choice the order or
 design leaves open (moment 2), and stands in for rule 2's question; it
 never cuts or changes a requirement. Rule 4.3 is about the rules, not app
 code; rules 6 and 15 hold.
@@ -297,8 +310,9 @@ by. A function is placed by its component's scope, never by where code is
 convenient. Where one component reaches another, the map records the
 overlap and how it is reached. A function placed in another component's
 scope, a new door, or a new overlap is my decision, brought with a default
-before it is built. The chat that adds, moves or reaches a function
-updates the map in the same commit.
+before it is built. On an order, a new door or overlap is not coded: code
+the rest and flag that part with your default. The chat that adds, moves
+or reaches a function updates the map in the same commit.
 
 **30. Memory.** This governs the shared project memory every chat loads
 (the KSA project's `memory` folder), not an assistant's own private memory
